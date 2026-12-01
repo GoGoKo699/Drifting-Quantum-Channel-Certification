@@ -53,10 +53,10 @@ For the lower bound use an isotropic prior on $`P`$. Under this prior, represent
 \mathbb E\langle e_j|(R_P\otimes I)|e_j\rangle=1-2a=\cos(2\theta).
 ```
 
-The angle $`\arccos(\operatorname{Re}\langle u,v\rangle)`$ between unit vectors obeys the triangle inequality on the real unit sphere. If $`|\psi_0\rangle`$ is the null output and $`|\psi_P\rangle`$ is the fault output of the tester, this gives
+The angle $`\arccos(\mathrm{Re}\langle u,v\rangle)`$ between unit vectors obeys the triangle inequality on the real unit sphere. If $`|\psi_0\rangle`$ is the null output and $`|\psi_P\rangle`$ is the fault output of the tester, this gives
 
 ```math
-\operatorname{Re}\mathbb E\langle\psi_0|\psi_P\rangle\ge\cos(2b\theta)
+\mathrm{Re}\mathbb E\langle\psi_0|\psi_P\rangle\ge\cos(2b\theta)
 \quad\text{when }2b\theta\le\pi/2.
 ```
 

@@ -8,7 +8,7 @@ Let $`\lvert\Phi\rangle=d^{-1/2}\sum_i\lvert i,i\rangle`$ be the probe and $`P`$
 
 ```math
 \lVert(P\otimes I)\lvert\Phi\rangle\rVert^2
-=\frac{\operatorname{Tr}(P)}{d}=\alpha.
+=\frac{\mathrm{Tr}(P)}{d}=\alpha.
 ```
 
 Every orientation therefore has the same initial weight $`\alpha=r/d`$. The probe-side known reflection is $`R_\Phi=2\lvert\Phi\rangle\!\langle\Phi\rvert-I`$. One application of the bare gate followed by $`R_\Phi`$ gives a rotation with angle magnitude $`2\theta`$, where $`\theta=\arcsin\sqrt{\alpha}`$. For $`k`$ repeated iterations at fixed orientation the probability outside the starting ray is $`\sin^2(2k\theta)`$.
