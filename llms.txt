@@ -1,0 +1,18 @@
+# Drifting Quantum Channel Certification
+
+> Exact identity-versus-reflection testing with one qubit retained across announced blocks, contrasted with the sharp classical-record limit and bounded-error query complexity.
+
+## Scientific routes
+
+- [Model and guarantees](science/model.md): read first for the promises, rank convention and meaning of error, memory and clock.
+- [Query bounds](science/query-bounds.md): exact one-sided static test, mixed adaptive block bound, announced and hidden-refresh query laws.
+- [Phase echo](science/phase-echo.md): one-qubit exact construction, sharp classical-record benchmark, singleton obstruction and ideal-control qualifiers.
+- [Resource account](science/resources.md): 12-call rank-one example, known gates, memory, padding and phase precision.
+- [Related work](references/RELATED_WORK.md): distinguish static, fixed-noisy-target and drifting-target models.
+
+## Learn and reproduce
+
+- [Learning route](learning/README.md): select a starting point for the main proof.
+- [Educational anchor](learning/anchor.md): verified Childs source and relevant sections.
+- [Milestones](learning/milestones.md): thirty dependencies and understanding targets.
+- [Verification](verification/README.md): run the finite numerical checks, which support the derivations without proving the general bounds.

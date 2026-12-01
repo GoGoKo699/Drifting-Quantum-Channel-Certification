@@ -2,7 +2,7 @@
 
 **Can a tester identify a gate fault exactly when the faulty subspace changes?** A single qubit kept coherent across blocks suffices. In each block, a phase echo turns an unknown rank-$`r`$ reflection into a known phase on that qubit whenever the probe returns. A failed return already certifies the fault.
 
-The tester receives ordinary calls to a $`d`$-dimensional gate. Under the null it is the identity. Under the alternative it is $`I-2P`$, with $`P`$ an unknown rank-$`r`$ projector that stays fixed for each announced block of $`B`$ calls. Count every call, including padding.
+The tester receives ordinary calls to a $`d`$-dimensional gate. Under the null it is the identity. Under the alternative it is $`I-2P`$, with $`P`$ an unknown rank-$`r`$ projector that stays fixed for each announced block of $`B`$ calls. The known parameters obey $`1\le r\le d/2`$. Count every call, including padding.
 
 ```math
 Q=\Theta\!\left(\max\left\{\sqrt{d/r},\frac{d}{rB}\right\}\right).
@@ -13,8 +13,8 @@ The bound gives the optimal constant-error cost for every $`B\ge 1`$. For $`B\ge
 | Access between blocks | Guarantee |
 | --- | --- |
 | One persistent qubit | Exact certification with enough blocks of length $`B\ge 2`$. |
-| Classical records only | If $`2B\arcsin\sqrt{r/d}<\pi/2`$, every finite test with zero false alarms has positive miss probability under independent isotropic refreshes. |
-| Only singleton blocks | If $`r<d/2`$, even arbitrary quantum memory leaves positive miss probability for every finite test with zero false alarms. |
+| Classical records only | If $`2B\arcsin\sqrt{r/d}\lt \pi/2`$, every finite test with zero false alarms has positive miss probability under independent isotropic refreshes. |
+| Only singleton blocks | If $`r\lt d/2`$, even arbitrary quantum memory leaves positive miss probability for every finite test with zero false alarms. |
 
 ## Run the phase echo
 
